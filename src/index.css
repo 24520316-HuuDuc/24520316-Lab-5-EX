@@ -1,0 +1,104 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  --bg: #f5f7fb;
+  --surface: #ffffff;
+  --text: #1c2434;
+  --muted: #7c8799;
+  --border: #e8ebf1;
+  --shadow: 0 5px 20px rgba(27, 39, 65, 0.045);
+
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.2s, color 0.2s;
+}
+
+.app-shell.theme-dark {
+  --bg: #111827;
+  --surface: #1b2638;
+  --text: #edf2fa;
+  --muted: #9ba9bd;
+  --border: #2d3a4e;
+  --shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+.theme-dark .category-tag.healthcare {
+  background: #203d5b;
+  color: #8ecaff;
+}
+
+.theme-dark .category-tag.technology {
+  background: #382b57;
+  color: #c3a8ff;
+}
+
+.theme-dark .category-tag.business {
+  background: #4c3a24;
+  color: #ffd28b;
+}
+
+.theme-dark .status-tag.verified {
+  background: #1c4439;
+  color: #7ce0b6;
+}
+
+.theme-dark .status-tag.pending {
+  background: #4c3b24;
+  color: #ffd28b;
+}
+
+.theme-dark .stat-icon.blue {
+  background: #243b65;
+  color: #9bb8ff;
+}
+
+.theme-dark .stat-icon.green {
+  background: #1c4439;
+  color: #7ce0b6;
+}
+
+.theme-dark .stat-icon.orange {
+  background: #4c3b24;
+  color: #ffd28b;
+}
+
+.theme-dark .stat-icon.purple {
+  background: #382b57;
+  color: #c3a8ff;
+}
+
+.theme-dark .avatar {
+  background: #2a3d61;
+  color: #b9ccff;
+}
