@@ -1,0 +1,25 @@
+{
+  "name": "lab5-reels-backend",
+  "version": "2.0.0",
+  "description": "Lab 5 – Reels backend: Express 5 + Mongoose 8, atomic $inc endorsements",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node scripts/seed.js",
+    "seed:legacy": "node scripts/seed.js --legacy",
+    "migrate": "node scripts/migrate-likes.js",
+    "stress": "node scripts/stress-test.js",
+    "stress:naive": "node scripts/stress-test.js --naive"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "mongoose": "^8.9.5"
+  }
+}
