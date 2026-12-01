@@ -1,0 +1,24 @@
+{
+  "name": "lab5-chat-backend",
+  "version": "1.0.0",
+  "description": "Lab 5 – Ex2.2: Express 5 + Mongoose 8 Change Streams -> Pusher, Firebase token-verified API",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node scripts/seed.js",
+    "burst": "node scripts/burst.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "firebase-admin": "^13.0.0",
+    "mongoose": "^8.9.5",
+    "pusher": "^5.2.0"
+  }
+}

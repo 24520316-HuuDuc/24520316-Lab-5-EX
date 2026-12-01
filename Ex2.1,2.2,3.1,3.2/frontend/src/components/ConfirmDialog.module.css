@@ -1,0 +1,32 @@
+/* CSS Module cho modal xác nhận (scoped class, không đụng style toàn cục) */
+.dialog {
+  margin: auto; /* Tailwind preflight đặt margin:0 -> phải trả lại để modal nằm giữa */
+  width: min(92vw, 520px);
+  padding: 0;
+  border: 1px solid #334155;
+  border-radius: 16px;
+  background: #0f172a;
+  color: #e2e8f0;
+  box-shadow: 0 24px 64px rgb(0 0 0 / 0.55);
+}
+
+.dialog::backdrop {
+  background: rgb(2 6 23 / 0.72);
+  backdrop-filter: blur(3px);
+}
+
+.dialog[open] {
+  animation: pop 160ms ease-out;
+}
+
+.quote {
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 40vh;
+  overflow: auto;
+}
+
+@keyframes pop {
+  from { opacity: 0; transform: translateY(8px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}

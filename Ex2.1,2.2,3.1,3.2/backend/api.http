@@ -1,0 +1,32 @@
+### VS Code REST Client
+@base = http://localhost:5001
+# Lấy token: đăng nhập trên web, mở Console gõ: await window.__getIdToken()
+@token = PASTE_FIREBASE_ID_TOKEN
+
+### Health
+GET {{base}}/api/health
+
+### Không token -> 401
+GET {{base}}/api/v2/rooms/general/messages
+
+### Token sai -> 401
+GET {{base}}/api/v2/rooms/general/messages
+Authorization: Bearer abc.def.ghi
+
+### Có token -> 200
+GET {{base}}/api/v2/rooms/general/messages
+Authorization: Bearer {{token}}
+
+### Gửi tin -> 201 (broadcast qua Change Stream)
+POST {{base}}/api/v2/rooms/general/messages
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "text": "Hello từ REST Client" }
+
+### roomId sai -> 400
+GET {{base}}/api/v2/rooms/Bad Room!/messages
+Authorization: Bearer {{token}}
+
+### Evidence clips (public, read-only)
+GET {{base}}/api/v2/clips?player=nova
